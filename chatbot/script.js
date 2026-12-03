@@ -55,9 +55,9 @@ EQUIPMENT:
 DEPOT & CONTACT:
 - Address: 72 C B Downes Rd, Mkondeni, Pietermaritzburg, 3201
 - Hours: Mon-Fri 08:00-17:00, Sat 08:00-15:30, Sun & Public Holidays: Closed
-- Mr. A. Mthembu (Enquiries): 064 878 4287
 - Mr. T. Shezi (Operations/Logistics): 076 250 7239
-- F. Mthembu (Support): 064 814 5432
+- Ms. F. Mthembu (Support): 064 814 5432
+- Mr. A. Mthembu (Enquiries): 064 878 4287
 - Email: info@amabongosolutions.co.za
 
 EXPORTS:
@@ -277,7 +277,7 @@ const responses = {
   },
 
   quote: {
-    text: "<b>Contact Our Commercial Team:</b><br><br><i class='ph ph-phone'></i> <b>Mr. A. Mthembu (Trade Enquiries):</b><br><a href='tel:+27648784287'>064 878 4287</a><br><br><i class='ph ph-phone'></i> <b>Mr. T. Shezi (Operations & Logistics):</b><br><a href='tel:+27762507239'>076 250 7239</a><br><br><i class='ph ph-envelope'></i> <b>Email:</b> <a href='mailto:info@amabongosolutions.co.za'>info@amabongosolutions.co.za</a>",
+    text: "<b>Contact Our Commercial Team:</b><br><br><i class='ph ph-phone'></i> <b>Mr. T. Shezi (Operations & Logistics):</b><br><a href='tel:+27762507239'>076 250 7239</a><br><br><i class='ph ph-phone'></i> <b>Ms. F. Mthembu (Support):</b><br><a href='tel:+27648145432'>064 814 5432</a><br><br><i class='ph ph-phone'></i> <b>Mr. A. Mthembu (Trade Enquiries):</b><br><a href='tel:+27648784287'>064 878 4287</a><br><br><i class='ph ph-envelope'></i> <b>Email:</b> <a href='mailto:info@amabongosolutions.co.za'>info@amabongosolutions.co.za</a>",
     options: [
       { text: "<i class='ph ph-whatsapp-logo'></i> Chat on WhatsApp", value: "whatsapp_now" },
       { text: "<i class='ph ph-calculator'></i> Check Collection Feasibility", value: "wizard_start" },
